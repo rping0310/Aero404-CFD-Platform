@@ -36,7 +36,7 @@ Browser ──HTTPS──> nginx (可選) ──> uvicorn / FastAPI (systemd)
 
 **Job Session｜工作主控台**：在同一頁查看各伺服器的核心使用量與模擬工作狀態。
 
-![工作主控台顯示伺服器核心使用量與近期模擬工作](docs/screenshots/job-session.jpg)
+![工作主控台顯示伺服器核心使用量與近期模擬工作](docs/screenshots/job-session-by-anonymized.jpg)
 
 **Add Case｜建立案例**：選擇模擬類型、伺服器及核心配置，上傳幾何並設定工況參數後提交。
 

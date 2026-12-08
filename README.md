@@ -36,7 +36,7 @@ Browser ──HTTPS──> nginx (optional) ──> uvicorn / FastAPI (systemd)
 
 **Job Session** — See compute usage and job status across servers in one dashboard.
 
-![Job Session dashboard showing server capacity and recent simulation jobs](docs/screenshots/job-session.jpg)
+![Job Session dashboard showing server capacity and recent simulation jobs](docs/screenshots/job-session-by-anonymized.jpg)
 
 **Add Case** — Choose a simulation type, server and core allocation, upload geometry, and set case parameters before submitting.
 
