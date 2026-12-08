@@ -32,6 +32,20 @@ Browser ──HTTPS──> nginx (可選) ──> uvicorn / FastAPI (systemd)
 
 ---
 
+## 平台畫面預覽
+
+**Job Session｜工作主控台**：在同一頁查看各伺服器的核心使用量與模擬工作狀態。
+
+![工作主控台顯示伺服器核心使用量與近期模擬工作](docs/screenshots/job-session.jpg)
+
+**Add Case｜建立案例**：選擇模擬類型、伺服器及核心配置，上傳幾何並設定工況參數後提交。
+
+![建立案例表單包含幾何上傳、伺服器選擇與模擬參數](docs/screenshots/add-case.jpg)
+
+**Slices｜切面比較**：將兩個案例載入為 Main 和 Sub，並排查看流場切面。可視需求同步切面類型、位置或縮放。
+
+![Main 和 Sub 並排顯示靜壓係數切面](docs/screenshots/compare-slices.jpg)
+
 ## 1. 需求
 
 | 項目 | 說明 |

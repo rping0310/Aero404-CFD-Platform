@@ -32,6 +32,20 @@ Browser ──HTTPS──> nginx (optional) ──> uvicorn / FastAPI (systemd)
 
 ---
 
+## Platform preview
+
+**Job Session** — See compute usage and job status across servers in one dashboard.
+
+![Job Session dashboard showing server capacity and recent simulation jobs](docs/screenshots/job-session.jpg)
+
+**Add Case** — Choose a simulation type, server and core allocation, upload geometry, and set case parameters before submitting.
+
+![Add Case form with geometry upload, server selection and simulation parameters](docs/screenshots/add-case.jpg)
+
+**Slices** — Load two cases as Main and Sub to compare flow-field slices side by side. Synchronize slice type, position or zoom when needed.
+
+![Main and Sub cases showing static pressure coefficient slices side by side](docs/screenshots/compare-slices.jpg)
+
 ## 1. Requirements
 
 | Item | Notes |
